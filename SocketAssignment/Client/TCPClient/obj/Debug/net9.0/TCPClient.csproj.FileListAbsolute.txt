@@ -1,0 +1,14 @@
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\bin\Debug\net9.0\TCPClient.exe
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\bin\Debug\net9.0\TCPClient.deps.json
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\bin\Debug\net9.0\TCPClient.runtimeconfig.json
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\bin\Debug\net9.0\TCPClient.dll
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\bin\Debug\net9.0\TCPClient.pdb
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\TCPClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\TCPClient.AssemblyInfoInputs.cache
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\TCPClient.AssemblyInfo.cs
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\TCPClient.csproj.CoreCompileInputs.cache
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\TCPClient.dll
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\refint\TCPClient.dll
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\TCPClient.pdb
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\TCPClient.genruntimeconfig.cache
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Client\TCPClient\obj\Debug\net9.0\ref\TCPClient.dll

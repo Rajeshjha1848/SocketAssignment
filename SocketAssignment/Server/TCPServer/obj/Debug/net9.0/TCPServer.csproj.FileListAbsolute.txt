@@ -1,0 +1,14 @@
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\bin\Debug\net9.0\TCPServer.exe
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\bin\Debug\net9.0\TCPServer.deps.json
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\bin\Debug\net9.0\TCPServer.runtimeconfig.json
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\bin\Debug\net9.0\TCPServer.dll
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\bin\Debug\net9.0\TCPServer.pdb
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\TCPServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\TCPServer.AssemblyInfoInputs.cache
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\TCPServer.AssemblyInfo.cs
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\TCPServer.csproj.CoreCompileInputs.cache
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\TCPServer.dll
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\refint\TCPServer.dll
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\TCPServer.pdb
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\TCPServer.genruntimeconfig.cache
+C:\Users\Rajesh\OneDrive\Desktop\SocketAssignment\Server\TCPServer\obj\Debug\net9.0\ref\TCPServer.dll
